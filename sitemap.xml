@@ -98,6 +98,13 @@
     <priority>0.7</priority>
   </url>
 
+  <!-- Campaign -->
+  <url>
+    <loc>https://land.firstmoverfund.com/land/space-x/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
   <!-- Lead gen -->
   <url>
     <loc>https://land.firstmoverfund.com/land/ebooks/</loc>
