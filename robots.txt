@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Campaign pages — allow indexing
+Allow: /land/space-x/
+
+# Post-conversion pages — no index value
+Disallow: /land/thank-you/
+
+Sitemap: https://land.firstmoverfund.com/sitemap.xml
