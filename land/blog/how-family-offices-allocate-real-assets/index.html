@@ -6,6 +6,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>How Family Offices Are Allocating to Real Assets in 2026 — First Mover Fund</title>
   <meta name="description" content="Family offices are increasing allocations to real assets as inflation persistence and equity volatility reshape portfolio construction. An analysis of where capital is going and why." />
+  <meta property="og:image" content="https://d8j0ntlcm91z4.cloudfront.net/user_3E7JAVPwA7DZLNJSwAYUmbE0qfD/hf_20260611_084748_62629445-3dd8-4cd8-8744-bbcd05efbacb.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%231e293b'/><text x='16' y='22' font-family='sans-serif' font-size='18' font-weight='bold' text-anchor='middle' fill='%23f59e0b'>F</text></svg>" />
   <script type="text/javascript" id="hs-script-loader" async defer src="//js.hs-scripts.com/8515463.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -83,6 +86,7 @@
     .related-tag{font-family:'Clash Display',sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--amber);}
     .related-title{font-size:13px;font-weight:700;color:var(--parchment);line-height:1.4;flex:1;}
     .related-arrow{font-size:16px;color:var(--parchment-2);}
+    #reading-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:var(--amber);z-index:300;transition:width .1s linear;}
   </style>
   <script type="application/ld+json">
   {
@@ -98,6 +102,7 @@
   </script>
 </head>
 <body>
+<div id="reading-progress"></div>
 <nav>
   <a href="/" class="nav-brand">
     <img src="https://www.firstmoverfund.com/hubfs/FMF%20Horizontal%20Logo-1.png" alt="First Mover Fund" class="nav-logo" onerror="this.style.display='none'" />
@@ -241,6 +246,9 @@
 <script>
   var btn=document.getElementById('navHamburger'),drawer=document.getElementById('mobileDrawer');
   if(btn&&drawer){btn.addEventListener('click',function(){btn.classList.toggle('open');drawer.classList.toggle('open');document.body.style.overflow=drawer.classList.contains('open')?'hidden':'';});drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){btn.classList.remove('open');drawer.classList.remove('open');document.body.style.overflow='';});});}
+</script>
+<script>
+(function(){var bar=document.getElementById('reading-progress');function upd(){var d=document.documentElement,b=document.body,st='scrollTop',sh='scrollHeight';var pct=(d[st]||b[st])/((d[sh]||b[sh])-d.clientHeight)*100;bar.style.width=Math.min(pct,100)+'%';}window.addEventListener('scroll',upd,{passive:true});upd();})();
 </script>
 </body>
 </html>
