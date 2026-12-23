@@ -46,3 +46,5 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .styles{display:flex;gap:6px;margin-left:auto}.styles button{font:700 10px var(--body);padding:6px 8px;background:none;color:var(--dim);border:1px solid #8886;cursor:pointer}.styles button[aria-pressed=true]{background:var(--amber);border-color:var(--amber);color:var(--ink)}
 
 #send:disabled{opacity:.5;cursor:default}
+#fields input:not([type=radio]):not([type=checkbox]),#fields textarea{width:100%;padding:11px 14px;border:1px solid var(--rule);background:var(--light);color:var(--ink);font:13px var(--body)}
+#register a{color:inherit}
